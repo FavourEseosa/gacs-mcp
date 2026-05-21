@@ -1,0 +1,15 @@
+{
+  "name": "gacs-mcp",
+  "version": "1.0.0",
+  "description": "Global Agent Context Server — MCP server for shared agent context",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "inspect": "npx @modelcontextprotocol/inspector node src/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "latest",
+    "zod": "latest"
+  }
+}
